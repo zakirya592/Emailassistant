@@ -1,0 +1,13 @@
+imapclient
+pyzmail36
+openai
+plyer
+
+# Optional but useful
+python-dotenv
+faiss-cpu
+streamlit
+fastapi
+uvicorn
+groq
+streamlit
