@@ -25,6 +25,9 @@ Guidelines:
 - Do NOT repeat the original email
 - Do NOT include subject or metadata.
 - Reply to the email below.
+- Do NOT add any signature or closing like "Best", "Regards", "Thanks"
+- Do NOT write your name
+- End the message naturally without sign-off
 
 Style:
 {USER_STYLE}
